@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+    <html lang="fr-FR">
+        <head>
+            <title>Inscripstion/ Connexion Groupe Mourchid Excellence</title>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <link rel="stylesheet" href="style.css">
+        </head>
+        <body>
+            <header>
+                <h2>Bienvenue! Vous êtes sur le site internet du Groupe Mourchid Excellence 🎓.</h2>
+                <div>
+                    <nav>
+                        <button class="burger" onclick="Menu()">≡</button>
+                        <ul id="menu">
+                            <li><a href="index.html">Accueil</a> </li>
+                            <li><a href="planning.html" target="_blank">Planning</a> </li>
+                            <li><a href="ressources.html" target="_blank">Ressources</a> </li>
+                            <li><a href="travaux.html" target="_blank">Travaux</a> </li>
+                            <li><a href="paiement.html" target="_blank">Paiement</a> </li>
+                            <li><a href="contact.html" target="_blank">Contact</a> </li>
+                            <li><a href="compte.html" target="_blank">Connexion</a> </li>
+                        </ul>
+                    </nav>
+                </div>
+            </header>
+            <main>
+                <div class="sign">
+                    <div class="logo">
+                        <img src="logo.jpg" alt="logo de l'organisation">
+                    </div>
+                    <div class="form">
+                        <form method="post" action="">
+                            <label for="num">Numéro de téléphone</label>
+                            <input type="number" required name="num" id="num"><br>
+                            <label for="pass">Mot de passe</label>
+                            <input type="text" id="pass" name="pass" required><br>
+                            <input type="submit" value="Se connecter"><br>
+                            <strong>Vous n'avez pas un compte inscrivez-vous</strong>
+                            <button onclick="ins()">S'inscrire</button>
+
+                        </form>
+                    </div>
+                </div>
+            </main>
+            <script>
+                function ins(){
+                    window.open('inscrip.html', '_blank')
+                };
+                function Menu(){
+                    document.getElementById("menu").classList.toggle("show");
+                };
+            </script>
+        </body>
+    </html>

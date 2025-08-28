@@ -1,0 +1,185 @@
+body{
+    padding:  0 auto;
+}
+header{
+    background-color: #333;
+    color: white;
+    
+}
+header h2{
+    text-align: center;
+}
+header div{
+    background-color: rgb(6, 113, 19);
+}
+.form{
+    flex: 1;
+}
+.logo{
+    flex: 1;
+}
+.sign{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/*Bouton burger caché sur pc a cause de display: none*/
+.burger{
+    display: none;
+    font-size: 27px;
+    cursor: pointer;
+    background-color: rgb(3, 57, 9);
+}
+nav ul{
+    display: flex;
+    justify-content: center;
+}
+nav li{
+    list-style-type: none;
+    margin: 0px 10px;
+    font-size: 25px;
+}
+nav li a{
+    text-decoration: none;
+    color: white;
+}
+.accroh{
+    display: flex;
+    text-align: center;
+    
+    
+}
+.tex1{
+    flex: 1;
+    text-align: center;
+}
+.ima{
+    border-radius: 20px;
+    flex: 1;
+}
+.mod{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+span{
+    font-size: 27px;
+    background-color: rgb(12, 122, 14);
+    display: flex;
+    height: 200px;
+    border-radius: 20px;
+    justify-content: center;
+    align-items: center;
+    padding : 10px;
+}
+button a{
+    text-decoration: none;
+    color: black;
+}
+.clax{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 550px;
+}
+.av{
+    text-align: center;
+}
+button a{
+    display: block;
+    font-size: 15px;
+}
+.plan a{
+    text-decoration: none;
+    color: white;
+    background-color: rgb(42, 99, 6);
+    border-radius: 3px;
+}
+.log{
+    text-align: center;
+}
+.log a{
+    text-decoration: none;
+    color: black;
+}
+footer{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding-top: 14px;
+}
+footer div a{
+    text-decoration: none;
+    color: rgb(31, 215, 10);
+    font-size: 15px;
+}
+.plan{
+    margin: 0 auto;
+    text-align: center;
+    background-color: #7f7c7c;
+    padding: 5px;
+    width: 300px;
+}
+/*Responsive*/
+@media (max-width: 768px){
+    header{
+        margin: 0 auto;
+        padding-top: 3px;;
+    }
+    header div{
+        background-color: #333;
+    }
+    nav ul{
+        display: none;
+        
+    }
+    nav ul.show{
+        display: flex; /*on affiche le menu si le button buger le déclanche*/
+        flex-direction: column;
+        text-align: center;
+    }
+    .burger{
+        display: block;
+    }
+    .accroh{
+        flex-direction: column;
+        text-align: center;
+    }
+    .clax{
+        flex-direction: column;
+        text-align: center;
+    }
+    span{
+        border-bottom-left-radius: 0px;
+        border-bottom-right-radius: 0px;
+        display: inline-block;
+        height: 40px;
+        border-bottom: 3px solid #333;
+
+    }
+    .mod{
+        background-color: black;
+        color: white;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+
+    }
+    .ins{
+        display: inline-block;
+    }
+    .plan{
+        display: block;
+        width: 70%;
+        margin: 0 auto;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+    .log{
+        text-align: center;
+    }
+    .sign{
+        flex-direction: column;
+        text-align: center;
+    }
+}
